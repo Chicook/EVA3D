@@ -4,3 +4,5 @@ smpl_models
 checkpoint
 evaluations
 datasets
+config.bat
+node_modules
